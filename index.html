@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkyFetch Weather Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>SkyFetch Weather Dashboard</h1>
+
+<div class="search-section">
+<input type="text" id="city-input" placeholder="Enter city name">
+<button id="search-btn">Search</button>
+</div>
+
+<!-- Recent Searches -->
+<div class="recent-section">
+<h3>Recent Searches</h3>
+<div id="recent-searches"></div>
+<button id="clear-history">Clear History</button>
+</div>
+
+<!-- Current Weather -->
+<div id="weather-container"></div>
+
+<!-- Forecast -->
+<div id="forecast-container" class="forecast-grid"></div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
